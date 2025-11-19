@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.StressBuddy" parent="Theme.Material3.DayNight">
+        <!-- Customize your light/dark theme here -->
+    </style>
+</resources>
+
+

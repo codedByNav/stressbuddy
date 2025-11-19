@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Gradle / build
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local properties
+local.properties
+
+# logs
+*.log
+
+# node_modules if web content included
+node_modules/
+
+# temp files
+/tmp/
